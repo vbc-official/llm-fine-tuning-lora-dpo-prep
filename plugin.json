@@ -1,0 +1,17 @@
+{
+  "name": "llm-fine-tuning-lora-dpo-prep",
+  "displayName": "Preparing Clean Datasets for LoRA Fine-Tuning and DPO Alignment (Chuẩn bị tập dữ liệu sạch cho LoRA Fine-Tuning và căn chỉnh DPO)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-fine-tuning-lora-dpo-prep",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Preparing Clean Datasets for LoRA Fine-Tuning and DPO Alignment | Chuẩn bị tập dữ liệu sạch cho LoRA Fine-Tuning và căn chỉnh DPO - Chuẩn bị tập dữ liệu SFT và cặp ưu tiên DPO đã khử",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-fine-tuning-lora-dpo-prep (Chuẩn bị tập dữ liệu sạch cho LoRA Fine-Tuning và căn chỉnh DPO) to my current task",
+    "Validate inputs and checklist for llm-fine-tuning-lora-dpo-prep"
+  ]
+}
